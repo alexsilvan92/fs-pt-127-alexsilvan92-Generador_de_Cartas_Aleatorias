@@ -1,35 +1,48 @@
 <!doctype html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <link rel="icon" href="./assets/img/4geeks.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hello Rigo with Vanilla.js</title>
+    <title>Generador de Cartas Aleatorias</title>
 
-    <!-- Fontawesome is our recomended library for icons -->
-    <link
-      rel="stylesheet"
-      href="https://use.fontawesome.com/releases/v5.2.0/css/all.css"
-      integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ"
-      crossorigin="anonymous"
-    />
-  </head>
-  <body>
-    <!-- Write your HTML code here, you can delete everything withing the body tags -->
-    <div class="container-fluid text-center">
-      <h1 class="mt-5">Hello Rigo!</h1>
-      <img src="./assets/img/rigo-baby.jpg" />
-      <p class="alert alert-warning mt-4">
-        If this text is <b>not</b> centered and <b>yellow</b>, you probably have
-        an error
-      </p>
-      <div class="fixed-bottom p-4">
-        Made with ❤️ by
-        <a href="https://www.4geeksacademy.com">4Geeks Academy</a>
-      </div>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!-- Link al Css -->
+    <link rel="stylesheet" type="text/css" href="style.css" />
+
+</head>
+
+<body>
+    <div class="container">
+        <div id="card" class="card">
+            <div class="card-corner top">
+                <span class="corner-suit"></span>
+            </div>
+            <div id="value" class="card-value"></div>
+            <div class="card-corner bottom">
+                <span class="corner-suit"></span>
+            </div>
+        </div>
+
+        <button id="newCard">Nueva carta</button>
+
+        <div class="size-controller">
+            <div class="size-inputs">
+                <label>Ancho:
+                    <input id="widthInput" type="number" placeholder="250" min="150" max="500" />
+                </label>
+                <label>Alto:
+                    <input id="heightInput" type="number" placeholder="350" min="200" max="600" />
+                </label>
+            </div>
+            <button id="applySizeBtn">Aplicar</button>
+        </div>
+
     </div>
 
-    <!-- Do not delete this script tag, this is what connects your HTML with the Javascript code -->
-    <script type="module" src="/app.js"></script>
-  </body>
+    <script type="module" src="app.js"></script>
+</body>
+
 </html>

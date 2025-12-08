@@ -22,3 +22,4 @@ public/
 *.njsproj
 *.sln
 *.sw?
+config.json
